@@ -30,6 +30,60 @@ function App() {
             carrera="Administracion Industrial"
             estado="Matriculado"
           />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
+
+          <AlumnoCard
+            nombre="Carlos Mendoza"
+            carrera="Administracion Industrial"
+            estado="Matriculado"
+          />
         </div>
       </div>
     </>
